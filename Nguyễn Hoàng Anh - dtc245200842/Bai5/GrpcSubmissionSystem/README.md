@@ -1,5 +1,5 @@
 # EduSubmit gRPC – Bài 5
-Bai5 - dtc245200502 - Nguyễn Tuấn Anh
+Bai5 - dtc245200842 - nguyễn hoàng anh
 ## Chạy bài
 
 Từ thư mục `GrpcSubmissionSystem`, chạy `dotnet build GrpcSubmissionSystem.slnx`. Mở hai Terminal riêng để chạy dịch vụ chấm và API.
